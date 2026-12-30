@@ -1,0 +1,16 @@
+{
+  "name": "dreamirror",
+  "owner": {
+    "name": "Dreamirror",
+    "email": "support@dreamirror.tv"
+  },
+  "description": "Dreamirror plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "dreamirror",
+      "source": "./",
+      "description": "Generate AI images and videos with Dreamirror, poll tasks, and check the account balance.",
+      "version": "1.0.0"
+    }
+  ]
+}

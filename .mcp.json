@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "dreamirror": {
+      "type": "http",
+      "url": "https://dreamirror.tv/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.dreamirror_api_key}"
+      }
+    }
+  }
+}
