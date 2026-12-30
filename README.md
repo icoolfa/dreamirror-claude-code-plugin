@@ -21,23 +21,21 @@ claude plugin install dreamirror@dreamirror
 
 ### From a local checkout
 
-At a repository root:
-
 ```powershell
-claude plugin marketplace add <absolute path to this claude-code directory>
+claude plugin marketplace add <absolute path to this plugin repository>
 claude plugin install dreamirror@dreamirror
 ```
 
 Or load it only for one session:
 
 ```powershell
-claude --plugin-dir <absolute path to this claude-code directory>
+claude --plugin-dir <absolute path to this plugin repository>
 ```
 
 ### Validate
 
 ```powershell
-claude plugin validate <absolute path to this claude-code directory>
+claude plugin validate <absolute path to this plugin repository>
 ```
 
 ## API key
